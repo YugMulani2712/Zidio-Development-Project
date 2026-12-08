@@ -367,10 +367,8 @@ http://localhost:8501
 
 ## Author
 
-**Dharm Maniya**
 **Yug Mulani**
 
-B.Tech Artificial Intelligence and Data Science
 B.Tech Computer Science & Design
 Machine Learning & Data Science Project
 
