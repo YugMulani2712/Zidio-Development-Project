@@ -370,7 +370,6 @@ http://localhost:8501
 **Yug Mulani**
 
 B.Tech Computer Science & Design
-Machine Learning & Data Science Project
 
 ---
 
